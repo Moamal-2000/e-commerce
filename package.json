@@ -34,7 +34,7 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.4",
-    "npm-check-updates": "^23.0.2",
+    "npm-check-updates": "^23.1.0",
     "postcss": "^8.5.26",
     "sass": "^1.103.1",
     "vite": "^8.4.4"
